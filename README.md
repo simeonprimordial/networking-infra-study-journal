@@ -1,6 +1,6 @@
 # Networking & Infrastructure Study Journal
 
-This is Simeon Siaka's single central log for networking, cloud, and infrastructure study. Every YouTube playlist or standalone video studied gets one entry here — link, date, topics covered, depth, and notes — rather than creating a new repo per playlist.
+This is Simeon Siaka's single central log for networking, cloud, and infrastructure study. Every YouTube playlist or standalone video studied gets one entry here — link, date, topics covered, depth, and notes.
 
 ## Study Log
 
